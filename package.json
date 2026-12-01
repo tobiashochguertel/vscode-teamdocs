@@ -98,14 +98,14 @@
     "@types/node": "^25.8.0",
     "esbuild": "^0.28.0",
     "@types/vscode": "^1.120.0",
-    "@typescript-eslint/eslint-plugin": "^8.16.0",
-    "@typescript-eslint/parser": "^8.16.0",
-    "eslint": "^10.3.0",
+    "@typescript-eslint/eslint-plugin": "^8.74.0",
+    "@typescript-eslint/parser": "^8.74.0",
+    "eslint": "^10.16.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.59.3"
+    "typescript-eslint": "^8.74.0"
   },
   "dependencies": {
-    "minimatch": "^11.0.5"
+    "minimatch": "^11.0.10"
   },
   "overrides": {
     "flatted": "^3.4.2"
