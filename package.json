@@ -139,7 +139,7 @@
     "typescript-eslint": "^8.74.0"
   },
   "dependencies": {
-    "minimatch": "^11.0.9"
+    "minimatch": "^11.0.10"
   },
   "overrides": {
     "flatted": "^3.4.2",
